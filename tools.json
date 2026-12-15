@@ -1,0 +1,1038 @@
+{
+ "title": "AI 도구함",
+ "subtitle": "하려는 일로 찾는 AI 도구",
+ "checked": "2026-12-15",
+ "cats": [
+  {
+   "id": "assist",
+   "name": "기본 AI 비서",
+   "ask": "AI를 하나만 쓴다면 무엇부터 써야 하나요?",
+   "tips": []
+  },
+  {
+   "id": "research",
+   "name": "자료 조사·요약",
+   "ask": "자료를 찾고, 긴 문서나 영상을 빨리 파악하고 싶어요",
+   "tips": []
+  },
+  {
+   "id": "docs",
+   "name": "문서·발표자료",
+   "ask": "보고서·번역·PPT·설명 그림을 빨리 만들고 싶어요",
+   "tips": [
+    {
+     "text": "PPT는 Claude에서도 만듭니다",
+     "video": {
+      "yt": "bqJ3dWwvDyY",
+      "date": "2026-09-03",
+      "minutes": 17,
+      "channel": "김용성 교수의 AI 클래스",
+      "title": "PPT 안에 클로드(Claude)가 들어왔습니다 | 클로드 for PPT 완벽 가이드  | 회사 템플릿 그대로 자동 생성 (프롬프트 모음집 무료 제공)"
+     }
+    },
+    {
+     "text": "한글(HWPX) 보고서는 ChatGPT로도 만듭니다",
+     "video": {
+      "yt": "l--IDSkoI5A",
+      "date": "2026-10-01",
+      "minutes": 9,
+      "channel": "김용성 교수의 AI 클래스",
+      "title": "클로드만 되는 줄 알았죠? 챗GPT(ChatGPT)도 한글 보고서 됩니다 | HWPX 스킬 설치부터 커스터마이징까지 (무료 배포)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "name": "디자인·이미지",
+   "ask": "포스터·카드뉴스·썸네일·제품 사진이 필요해요",
+   "tips": [
+    {
+     "text": "이미지는 Gemini(나노바나나)에서도 만듭니다",
+     "video": {
+      "yt": "SqjOXrbM2c4",
+      "date": "2025-09-18",
+      "minutes": 25,
+      "channel": "온선 [온라인 선생님] ",
+      "title": "제미나이 (나노바나나) 기능 A~Z까지 총정리! 이제 이미지 관련은 이 영상 하나로 끝!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "video",
+   "name": "영상",
+   "ask": "홍보 영상이나 쇼츠를 만들고 자막을 달고 싶어요",
+   "tips": []
+  },
+  {
+   "id": "sound",
+   "name": "소리·녹음",
+   "ask": "회의·강의 녹음을 글로 바꾸거나, 내레이션·배경음악이 필요해요",
+   "tips": []
+  },
+  {
+   "id": "study",
+   "name": "연구·수업",
+   "ask": "논문을 찾아 읽거나, 수업·워크숍 자료를 만들어야 해요",
+   "tips": []
+  },
+  {
+   "id": "make",
+   "name": "만들기·맡기기",
+   "ask": "코딩 없이 웹페이지·작은 도구를 만들거나, 일을 통째로 맡기고 싶어요",
+   "tips": []
+  }
+ ],
+ "tools": [
+  {
+   "id": "t-chatgpt",
+   "cat": "assist",
+   "name": "ChatGPT",
+   "url": "https://chatgpt.com/",
+   "desc": "글쓰기·요약·이미지·자료 분석까지 두루 되는 대화형 AI",
+   "pick": true,
+   "video": {
+    "yt": "1l5ARDirWRg",
+    "date": "2026-09-20",
+    "minutes": 24,
+    "channel": "딩코의 AI 심야 아지트",
+    "title": "직장인이 챗GPT 워크로 하는 7가지 ㅣ 문서, 엑셀, PPT, 웹사이트까지 (유료 플랜)"
+   },
+   "tags": [
+    "번역",
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "보고서",
+    "이미지",
+    "그림",
+    "요약",
+    "엑셀",
+    "데이터"
+   ]
+  },
+  {
+   "id": "t-claude",
+   "cat": "assist",
+   "name": "Claude",
+   "url": "https://claude.ai/",
+   "desc": "긴 문서를 읽고 글을 다듬고, 문서·표·화면을 바로 만들어 주는 AI",
+   "pick": true,
+   "video": {
+    "yt": "NfEzSbcg_Ws",
+    "date": "2026-06-20",
+    "minutes": 4,
+    "channel": "감자나라ai",
+    "title": "[H/L] Claude Artifacts로 DOCX, XLSX, PPTX, PDF 파일 만드는 법"
+   },
+   "tags": [
+    "번역",
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "보고서",
+    "요약",
+    "엑셀",
+    "데이터"
+   ]
+  },
+  {
+   "id": "t-gemini",
+   "cat": "assist",
+   "name": "Gemini 제미나이",
+   "url": "https://gemini.google.com/app",
+   "desc": "구글 계정으로 쓰는 AI. 이미지도 만들어 줍니다",
+   "video": {
+    "yt": "AD6wd0WknrQ",
+    "date": "2026-06-19",
+    "minutes": 5,
+    "channel": "해피브레인",
+    "title": "제미나이&클로드 비즈니스 문서 자동 작성법: 엑셀 견적서부터 기획서 파일 출력까지"
+   },
+   "tags": [
+    "번역",
+    "보고서",
+    "이미지",
+    "그림",
+    "요약"
+   ]
+  },
+  {
+   "id": "t-copilot",
+   "cat": "assist",
+   "name": "Microsoft Copilot 코파일럿",
+   "url": "https://copilot.com/",
+   "desc": "윈도우·오피스를 쓰는 분에게 익숙한 마이크로소프트의 AI 비서",
+   "video": {
+    "yt": "luT_F13bTtk",
+    "date": "2026-06-22",
+    "minutes": 22,
+    "channel": "오빠두엑셀 l 엑셀 강의 대표채널",
+    "title": "이제 코파일럿이 무료로 제공됩니다! | 실무자를 위한 M365 코파일럿 5가지 실전 활용법"
+   },
+   "tags": [
+    "보고서",
+    "엑셀",
+    "데이터"
+   ]
+  },
+  {
+   "id": "t-wrtn",
+   "cat": "assist",
+   "name": "뤼튼",
+   "url": "https://wrtn.ai/",
+   "desc": "한국어 화면으로 가볍게 시작하는 국산 AI 서비스",
+   "video": {
+    "yt": "AC-Xi5XUIm8",
+    "date": "2026-03-25",
+    "minutes": 26,
+    "channel": "Baekstip",
+    "title": "뤼튼 AI로 유튜브 영상 요약, 뉴스 요약까지? 다양한 활용법 쉽게 알려드립니다."
+   },
+   "tags": []
+  },
+  {
+   "id": "t-perplexity",
+   "cat": "research",
+   "name": "Perplexity 퍼플렉시티",
+   "url": "https://www.perplexity.ai/",
+   "desc": "답마다 출처를 달아 주는 AI 검색",
+   "pick": true,
+   "video": {
+    "yt": "MzjPbTOrcow",
+    "date": "2025-11-08",
+    "minutes": 11,
+    "channel": "AI 콘텐츠 마스터 세인투",
+    "title": "챗GPT보다 실속 있는 무료 AI 비서, 퍼플렉시티 사용법 총정리"
+   },
+   "tags": [
+    "논문",
+    "검색"
+   ]
+  },
+  {
+   "id": "t-gemini-notebook",
+   "cat": "research",
+   "name": "Gemini Notebook (옛 노트북LM)",
+   "url": "https://notebook.google/",
+   "desc": "내가 올린 자료를 바탕으로 답하고, 요약과 음성 해설을 만들어 줍니다",
+   "pick": true,
+   "video": {
+    "yt": "KPrqrQ1QL2M",
+    "date": "2026-11-19",
+    "minutes": 15,
+    "channel": "오빠두엑셀 l 엑셀 강의 대표채널",
+    "title": "제미나이 노트북이 완전히 달라졌습니다 | 무제한 소스로 성능 200% 올리는 AI 리서치 방법"
+   },
+   "tags": [
+    "요약",
+    "마인드맵",
+    "도식",
+    "순서도"
+   ]
+  },
+  {
+   "id": "t-genspark",
+   "cat": "research",
+   "name": "Genspark 젠스파크",
+   "url": "https://www.genspark.ai/",
+   "desc": "자료 조사부터 슬라이드·문서·표까지 한곳에서 만들어 줍니다",
+   "video": {
+    "yt": "iuCKDwKhANc",
+    "date": "2026-07-12",
+    "minutes": 12,
+    "channel": "에이커, 돈이되는 AI와 이커머스",
+    "title": "AI 작업시간 10배 빨라지는 젠스파크 실전 활용법 | 가장 쉬운 에이전트 AI 사용법"
+   },
+   "tags": [
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "보고서",
+    "검색"
+   ]
+  },
+  {
+   "id": "t-felo",
+   "cat": "research",
+   "name": "Felo 펠로",
+   "url": "https://felo.ai/search",
+   "desc": "해외 자료도 한국어로 물어 찾는 AI 검색. 마인드맵·발표자료로도 바꿔 줍니다",
+   "tags": [
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "마인드맵",
+    "도식",
+    "순서도",
+    "검색"
+   ]
+  },
+  {
+   "id": "t-readray",
+   "cat": "research",
+   "name": "리드레이 (옛 릴리스)",
+   "url": "https://readray.ai/ko/",
+   "desc": "유튜브 영상·PDF·문서를 한국어로 요약",
+   "tags": [
+    "요약"
+   ]
+  },
+  {
+   "id": "t-liner",
+   "cat": "research",
+   "name": "라이너",
+   "url": "https://liner.com/ko",
+   "desc": "출처를 보여 주는 검색과 논문 조사",
+   "tags": [
+    "논문",
+    "검색"
+   ]
+  },
+  {
+   "id": "t-gamma",
+   "cat": "docs",
+   "name": "Gamma 감마",
+   "url": "https://gamma.app/ko",
+   "desc": "글을 넣으면 발표자료·문서·웹페이지 초안을 만들어 줍니다",
+   "pick": true,
+   "video": {
+    "yt": "AQZPc2TJvSo",
+    "date": "2026-02-08",
+    "minutes": 24,
+    "channel": "Greenkokki AI",
+    "title": "노트북LM + 감마로 무료 고품질 PPT 만들고 편집하기 | 미친 조합... 일단 보세요."
+   },
+   "tags": [
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "보고서",
+    "홈페이지",
+    "웹사이트"
+   ]
+  },
+  {
+   "id": "t-deepl",
+   "cat": "docs",
+   "name": "DeepL 딥엘",
+   "url": "https://www.deepl.com/ko/translator",
+   "desc": "문서 파일째 올려서 번역하는 번역기",
+   "tags": [
+    "번역"
+   ]
+  },
+  {
+   "id": "t-napkin",
+   "cat": "docs",
+   "name": "Napkin 냅킨",
+   "url": "https://www.napkin.ai/",
+   "desc": "글을 도식·인포그래픽으로 바꿔 줍니다",
+   "video": {
+    "yt": "NrxMb6Gcdlk",
+    "date": "2026-01-01",
+    "minutes": 20,
+    "channel": "Greenkokki AI",
+    "title": "냅킨 AI 사용법 | 콘텐츠 제작 속도 2배 향상 | 블로그, 유튜브, PPT에 활용"
+   },
+   "tags": [
+    "마인드맵",
+    "도식",
+    "순서도"
+   ]
+  },
+  {
+   "id": "t-skywork",
+   "cat": "docs",
+   "name": "Skywork 스카이워크",
+   "url": "https://skywork.ai/",
+   "desc": "조사한 내용을 문서·슬라이드·표로 만들어 주는 업무용 AI",
+   "video": {
+    "yt": "mz_E1KYlBWM",
+    "date": "2025-07-23",
+    "minutes": 11,
+    "channel": "유튜브신쌤 AI",
+    "title": "요즘 가장 핫한 AI | PPT, 보고서, 웹페이지까지 한 번에! Skywork AI 실전 리뷰"
+   },
+   "tags": [
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "보고서"
+   ]
+  },
+  {
+   "id": "t-pulitzer",
+   "cat": "docs",
+   "name": "퓰리처 AI",
+   "url": "https://pulitzer.ai/ko",
+   "desc": "보도자료 초안 작성과 배포. 공연·전시 홍보 담당자에게",
+   "tags": [
+    "보도자료",
+    "홍보"
+   ]
+  },
+  {
+   "id": "t-whimsical",
+   "cat": "docs",
+   "name": "Whimsical 윔지컬",
+   "url": "https://whimsical.com/",
+   "desc": "순서도·마인드맵을 빠르게 그리는 도구",
+   "tags": [
+    "마인드맵",
+    "도식",
+    "순서도"
+   ]
+  },
+  {
+   "id": "t-diagrams",
+   "cat": "docs",
+   "name": "diagrams.net",
+   "url": "https://app.diagrams.net/",
+   "desc": "가입하지 않고 바로 쓰는 도식 그리기 도구",
+   "tags": [
+    "마인드맵",
+    "도식",
+    "순서도"
+   ]
+  },
+  {
+   "id": "t-canva",
+   "cat": "design",
+   "name": "Canva 캔바",
+   "url": "https://www.canva.com/ko_kr/",
+   "desc": "템플릿으로 포스터·카드뉴스·발표자료·영상까지 만드는 디자인 도구",
+   "pick": true,
+   "video": {
+    "yt": "Ep0l52-WBFQ",
+    "date": "2025-07-29",
+    "minutes": 12,
+    "channel": "이지쌤",
+    "title": "파일 가져오기만 하면 다 된다? 직장인 필수툴 캔바 활용법ㅣ이지쌤"
+   },
+   "tags": [
+    "쇼츠",
+    "릴스",
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "이미지",
+    "그림",
+    "로고",
+    "포스터",
+    "카드뉴스",
+    "썸네일",
+    "배경제거",
+    "사진"
+   ]
+  },
+  {
+   "id": "t-miricanvas",
+   "cat": "design",
+   "name": "미리캔버스",
+   "url": "https://www.miricanvas.com/ko",
+   "desc": "한국어 템플릿이 많은 국산 디자인 도구",
+   "pick": true,
+   "video": {
+    "yt": "TR0Q7HzDKdI",
+    "date": "2026-06-10",
+    "minutes": 44,
+    "channel": "Reveon Creative - 레브온 크리에이티브",
+    "title": "이 영상 하나면 미리캔버스 끝! 왕초보 올인원 패키지 (기본기부터 AI까지)"
+   },
+   "tags": [
+    "쇼츠",
+    "릴스",
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "로고",
+    "포스터",
+    "카드뉴스",
+    "썸네일"
+   ]
+  },
+  {
+   "id": "t-mangoboard",
+   "cat": "design",
+   "name": "망고보드",
+   "url": "https://www.mangoboard.net/",
+   "desc": "카드뉴스·PPT·포스터 템플릿을 갖춘 국산 도구",
+   "tags": [
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "포스터",
+    "카드뉴스",
+    "썸네일"
+   ]
+  },
+  {
+   "id": "t-midjourney",
+   "cat": "design",
+   "name": "Midjourney 미드저니",
+   "url": "https://www.midjourney.com/",
+   "desc": "분위기 있는 고품질 이미지를 만드는 AI",
+   "video": {
+    "yt": "uOsmuE9sKdc",
+    "date": "2026-02-10",
+    "minutes": 16,
+    "channel": "돈디 AI",
+    "title": "미드저니 사용법 총정리 (초보자 무료 가이드)"
+   },
+   "tags": [
+    "이미지",
+    "그림"
+   ]
+  },
+  {
+   "id": "t-ideogram",
+   "cat": "design",
+   "name": "Ideogram 이디오그램",
+   "url": "https://ideogram.ai/",
+   "desc": "글자가 들어간 포스터·로고 이미지에 강한 AI",
+   "tags": [
+    "이미지",
+    "그림",
+    "로고"
+   ]
+  },
+  {
+   "id": "t-firefly",
+   "cat": "design",
+   "name": "Adobe Firefly 파이어플라이",
+   "url": "https://firefly.adobe.com/",
+   "desc": "어도비의 이미지·영상 생성 도구",
+   "tags": [
+    "이미지",
+    "그림"
+   ]
+  },
+  {
+   "id": "t-draph",
+   "cat": "design",
+   "name": "드랩아트",
+   "url": "https://draph.art/ko",
+   "desc": "제품 사진으로 상세페이지와 썸네일을 만들어 주는 국산 서비스",
+   "tags": [
+    "배경제거",
+    "사진"
+   ]
+  },
+  {
+   "id": "t-pomelli",
+   "cat": "design",
+   "name": "Pomelli 포멜리",
+   "url": "https://labs.google.com/pomelli/about/",
+   "desc": "우리 브랜드에 맞춘 홍보 이미지를 만들어 주는 구글의 실험 서비스",
+   "video": {
+    "yt": "SsRpezWcJj0",
+    "date": "2026-03-12",
+    "minutes": 11,
+    "channel": "행글라이터",
+    "title": "드디어 한국에 풀린, 구글 AI 포멜리(pomelli)로 무료 마케팅 이미지 만들기"
+   },
+   "tags": [
+    "보도자료",
+    "홍보"
+   ]
+  },
+  {
+   "id": "t-clipdrop",
+   "cat": "design",
+   "name": "Clipdrop 클립드롭",
+   "url": "https://clipdrop.co/",
+   "desc": "배경 제거·지우기·확대 같은 이미지 손질",
+   "tags": [
+    "배경제거",
+    "사진"
+   ]
+  },
+  {
+   "id": "t-iloveimg",
+   "cat": "design",
+   "name": "iLoveIMG",
+   "url": "https://www.iloveimg.com/ko",
+   "desc": "사진 용량 줄이기·크기 변경·형식 변환",
+   "tags": [
+    "배경제거",
+    "사진"
+   ]
+  },
+  {
+   "id": "t-vrew",
+   "cat": "video",
+   "name": "Vrew 브루",
+   "url": "https://vrew.ai/ko/",
+   "desc": "자막을 자동으로 달고, 문서를 고치듯 영상을 편집하는 국산 프로그램",
+   "pick": true,
+   "video": {
+    "yt": "IbnVERjBfgg",
+    "date": "2026-06-04",
+    "minutes": 49,
+    "channel": "VIDEOCLASS",
+    "title": "누구나 쉽게 따라하는 브루(VREW) 2026 완벽 강좌"
+   },
+   "tags": [
+    "쇼츠",
+    "릴스",
+    "자막",
+    "목소리",
+    "성우",
+    "더빙",
+    "내레이션"
+   ]
+  },
+  {
+   "id": "t-capcut",
+   "cat": "video",
+   "name": "CapCut 캡컷",
+   "url": "https://www.capcut.com/ko-kr/",
+   "desc": "쇼츠·릴스용 영상 편집. 폰과 PC 모두 됩니다",
+   "pick": true,
+   "video": {
+    "yt": "QUUPORPQiJ4",
+    "date": "2026-08-30",
+    "minutes": 14,
+    "channel": "Greenkokki AI",
+    "title": "최신 캡컷 왕초보 가이드 2026 | 이 영상 하나로 끝내세요."
+   },
+   "tags": [
+    "쇼츠",
+    "릴스",
+    "자막"
+   ]
+  },
+  {
+   "id": "t-flow",
+   "cat": "video",
+   "name": "Google Flow 플로우",
+   "url": "https://flow.google.com/",
+   "desc": "구글의 영상·이미지 생성 작업실",
+   "video": {
+    "yt": "XxoSS2a2-R0",
+    "date": "2026-03-13",
+    "minutes": 17,
+    "channel": "테라아이",
+    "title": "구글 플로우(Flow)로 끝내는 AI 영상 제작! 프롬프트 전부 공개 #ai영상 #플로우 #제미나이 #flow #나노바나나 #veo"
+   },
+   "tags": [
+    "이미지",
+    "그림"
+   ]
+  },
+  {
+   "id": "t-kling",
+   "cat": "video",
+   "name": "Kling 클링",
+   "url": "https://kling.ai/",
+   "desc": "글이나 사진에서 짧은 영상을 만드는 AI",
+   "video": {
+    "yt": "l2fsWXlGCjw",
+    "date": "2026-02-08",
+    "minutes": 19,
+    "channel": "DONGTECH",
+    "title": "클링 AI, 10만 원 태우고 찾아낸 미친 기능들(Kling AI)"
+   },
+   "tags": [
+    "쇼츠",
+    "릴스"
+   ]
+  },
+  {
+   "id": "t-dreamina",
+   "cat": "video",
+   "name": "Dreamina 드리미나",
+   "url": "https://dreamina.capcut.com/ko-kr/",
+   "desc": "캡컷 계열의 영상·이미지 생성 AI",
+   "video": {
+    "yt": "XaK_iQw8wmY",
+    "date": "2026-02-13",
+    "minutes": 25,
+    "channel": "규쌤",
+    "title": "(실습 자료 배포)  이미지, 영상, 아바타까지 만들 수 있는 드리미나 AI 이 영상으로 사용법 끝내세요!"
+   },
+   "tags": [
+    "쇼츠",
+    "릴스",
+    "이미지",
+    "그림"
+   ]
+  },
+  {
+   "id": "t-higgsfield",
+   "cat": "video",
+   "name": "Higgsfield 힉스필드",
+   "url": "https://higgsfield.ai/ko",
+   "desc": "글이나 참고 이미지로 숏폼용 영상·이미지를 만드는 AI",
+   "video": {
+    "yt": "Nc6ywbkTmZU",
+    "date": "2026-07-24",
+    "minutes": 16,
+    "channel": "온선 [온라인 선생님] ",
+    "title": "요즘 숏폼 크리에이터들이 몰래 쓴다는 '힉스필드 AI' 사용법 (릴스, 숏츠 떡상 치트키)"
+   },
+   "tags": [
+    "쇼츠",
+    "릴스"
+   ]
+  },
+  {
+   "id": "t-runway",
+   "cat": "video",
+   "name": "Runway 런웨이",
+   "url": "https://runway.com/",
+   "desc": "영상 생성과 편집 효과를 함께 갖춘 AI",
+   "video": {
+    "yt": "eF0rwHZvUWU",
+    "date": "2026-09-01",
+    "minutes": 11,
+    "channel": "Skills Factory",
+    "title": "Runway AI - Tutorial for Beginners in 11 MINUTES !  [ UPDATED ]",
+    "lang": "en"
+   },
+   "tags": []
+  },
+  {
+   "id": "t-heygen",
+   "cat": "video",
+   "name": "HeyGen 헤이젠",
+   "url": "https://www.heygen.com/",
+   "desc": "말하는 아바타 영상을 만드는 AI",
+   "video": {
+    "yt": "RBws0JjsvXY",
+    "date": "2026-09-19",
+    "minutes": 9,
+    "channel": "프롬프트 시네마",
+    "title": "[AI아바타 생성 자동화] 유튜브 링크 하나로 내 AI 아바타 만들기 / 헤이젠 전 과정 AI더빙, 립싱크,"
+   },
+   "tags": [
+    "아바타"
+   ]
+  },
+  {
+   "id": "t-videostew",
+   "cat": "video",
+   "name": "비디오스튜",
+   "url": "https://videostew.com/ko/",
+   "desc": "슬라이드를 만들듯 영상을 편집하는 국산 온라인 편집기",
+   "tags": [
+    "자막"
+   ]
+  },
+  {
+   "id": "t-clovanote",
+   "cat": "sound",
+   "name": "클로바노트",
+   "url": "https://clovanote.naver.com/",
+   "desc": "회의·강의 녹음을 글로 바꾸고 요약해 줍니다",
+   "pick": true,
+   "video": {
+    "yt": "DjttMQ8b4U0",
+    "date": "2026-09-09",
+    "minutes": 9,
+    "channel": "네이버웍스 (NAVER WORKS)",
+    "title": "[클로바노트] AI 회의록 자동 생성 및 활용법"
+   },
+   "tags": [
+    "회의록",
+    "받아쓰기",
+    "녹취"
+   ]
+  },
+  {
+   "id": "t-daglo",
+   "cat": "sound",
+   "name": "다글로",
+   "url": "https://daglo.ai/",
+   "desc": "회의·강의 녹음과 영상 파일을 글로 받아써 줍니다",
+   "tags": [
+    "회의록",
+    "받아쓰기",
+    "녹취"
+   ]
+  },
+  {
+   "id": "t-suno",
+   "cat": "sound",
+   "name": "Suno 수노",
+   "url": "https://suno.com/",
+   "desc": "글로 설명하면 노래와 배경음악을 만들어 줍니다",
+   "pick": true,
+   "video": {
+    "yt": "yeGdq8EnyZc",
+    "date": "2026-11-26",
+    "minutes": 8,
+    "channel": "AI점프",
+    "title": "AI로 노래부터 뮤직비디오까지 만드는 법 | 이대로만 따라하세요! (수노 SUNO)"
+   },
+   "tags": [
+    "음악",
+    "노래",
+    "배경음악"
+   ]
+  },
+  {
+   "id": "t-elevenlabs",
+   "cat": "sound",
+   "name": "ElevenLabs 일레븐랩스",
+   "url": "https://elevenlabs.io/",
+   "desc": "자연스러운 AI 목소리로 글을 읽어 줍니다",
+   "video": {
+    "yt": "KQlJYZvWbQ0",
+    "date": "2026-07-07",
+    "minutes": 15,
+    "channel": "AI골든파이프라인",
+    "title": "일레븐랩스 설정부터 사용법까지, 초보자가 가장 빨리 끝내는 방법"
+   },
+   "tags": [
+    "목소리",
+    "성우",
+    "더빙",
+    "내레이션"
+   ]
+  },
+  {
+   "id": "t-typecast",
+   "cat": "sound",
+   "name": "타입캐스트",
+   "url": "https://typecast.ai/kr/",
+   "desc": "한국어 AI 성우로 내레이션을 만듭니다",
+   "tags": [
+    "목소리",
+    "성우",
+    "더빙",
+    "내레이션"
+   ]
+  },
+  {
+   "id": "t-clovadubbing",
+   "cat": "sound",
+   "name": "클로바더빙",
+   "url": "https://clovadubbing.naver.com/",
+   "desc": "영상에 한국어 AI 목소리를 입힙니다",
+   "tags": [
+    "목소리",
+    "성우",
+    "더빙",
+    "내레이션"
+   ]
+  },
+  {
+   "id": "t-scispace",
+   "cat": "study",
+   "name": "SciSpace 사이스페이스",
+   "url": "https://scispace.com/",
+   "desc": "논문을 찾고, 올린 논문을 쉬운 말로 풀어 줍니다",
+   "pick": true,
+   "video": {
+    "yt": "GhwUkD1bOtE",
+    "date": "2026-01-28",
+    "minutes": 11,
+    "channel": "AI수익화초월차선, AI상상력대장",
+    "title": "논문작성 끝났습니다. scispace 2026년 신기술 전부다 공개합니다(무료강의)"
+   },
+   "tags": [
+    "논문"
+   ]
+  },
+  {
+   "id": "t-consensus",
+   "cat": "study",
+   "name": "Consensus 컨센서스",
+   "url": "https://consensus.app/",
+   "desc": "질문하면 학술 논문을 근거로 답하는 검색",
+   "tags": [
+    "논문"
+   ]
+  },
+  {
+   "id": "t-elicit",
+   "cat": "study",
+   "name": "Elicit 일리싯",
+   "url": "https://elicit.com/",
+   "desc": "여러 논문을 표로 비교하고 정리",
+   "tags": [
+    "논문"
+   ]
+  },
+  {
+   "id": "t-researchrabbit",
+   "cat": "study",
+   "name": "ResearchRabbit 리서치래빗",
+   "url": "https://www.researchrabbit.ai/",
+   "desc": "논문 한 편에서 시작해 관련 논문을 이어서 찾아 줍니다",
+   "tags": [
+    "논문"
+   ]
+  },
+  {
+   "id": "t-connectedpapers",
+   "cat": "study",
+   "name": "Connected Papers",
+   "url": "https://www.connectedpapers.com/",
+   "desc": "논문 사이의 관계를 그림으로 보여 줍니다",
+   "tags": [
+    "논문"
+   ]
+  },
+  {
+   "id": "t-wayground",
+   "cat": "study",
+   "name": "Wayground (옛 퀴지즈)",
+   "url": "https://wayground.com/",
+   "desc": "퀴즈와 수업 활동을 만드는 도구",
+   "tags": [
+    "퀴즈",
+    "수업"
+   ]
+  },
+  {
+   "id": "t-magicschool",
+   "cat": "study",
+   "name": "MagicSchool 매직스쿨",
+   "url": "https://www.magicschool.ai/",
+   "desc": "수업 계획과 수업 자료를 만드는 교육자용 AI 모음",
+   "tags": [
+    "퀴즈",
+    "수업"
+   ]
+  },
+  {
+   "id": "t-inline",
+   "cat": "study",
+   "name": "인라인 AI",
+   "url": "https://www.inline-ai.com/",
+   "desc": "선생님용 AI 비서. 윈도우 PC에서 한글·엑셀·PPT 파일을 만들고 고칩니다",
+   "tags": [
+    "한글",
+    "hwp"
+   ]
+  },
+  {
+   "id": "t-aistudio",
+   "cat": "make",
+   "name": "Google AI Studio",
+   "url": "https://aistudio.google.com/",
+   "desc": "구글의 최신 제미나이를 써 보고 작은 앱까지 만들어 보는 곳",
+   "pick": true,
+   "video": {
+    "yt": "irw2SOuu_UI",
+    "date": "2026-02-22",
+    "minutes": 16,
+    "channel": "GPT PARK의 AI팩트",
+    "title": "제미나이 3.1 제대로 쓰는 법! 구글 AI 스튜디오 플레이그라운드 활용 가이드"
+   },
+   "tags": []
+  },
+  {
+   "id": "t-manus",
+   "cat": "make",
+   "name": "Manus 마누스",
+   "url": "https://manus.im/",
+   "desc": "조사부터 결과물까지 일을 통째로 맡기는 AI",
+   "video": {
+    "yt": "pNgQA_WX5YI",
+    "date": "2026-02-27",
+    "minutes": 9,
+    "channel": "디지털거북이",
+    "title": "이제 AI가 내 대신 일합니다! 왕초보도 진짜 쉽게 쓰는 만능 AI '마누스' 100% 활용법(Manus AI)"
+   },
+   "tags": []
+  },
+  {
+   "id": "t-lovable",
+   "cat": "make",
+   "name": "Lovable 러버블",
+   "url": "https://lovable.dev/",
+   "desc": "말로 설명해 웹사이트와 웹앱을 만듭니다",
+   "video": {
+    "yt": "ud_7Q14cw6g",
+    "date": "2026-05-18",
+    "minutes": 7,
+    "channel": "김용성 교수의 AI 클래스",
+    "title": "300만원짜리 홈페이지, 러버블(Lovable)로 직접 만들었습니다 | 코딩 없이 왕초보도 바이브코딩으로 10분 컷!(무료)"
+   },
+   "tags": [
+    "홈페이지",
+    "웹사이트"
+   ]
+  },
+  {
+   "id": "t-replit",
+   "cat": "make",
+   "name": "Replit 리플릿",
+   "url": "https://replit.com/",
+   "desc": "말로 앱을 만들고 바로 인터넷에 올립니다",
+   "video": {
+    "yt": "tChW6VoKhpM",
+    "date": "2026-01-31",
+    "minutes": 14,
+    "channel": "코드팩토리",
+    "title": "아무것도 몰라도 한줄로 앱을 개발 해주는 Replit"
+   },
+   "tags": [
+    "홈페이지",
+    "웹사이트"
+   ]
+  },
+  {
+   "id": "t-readdy",
+   "cat": "make",
+   "name": "Readdy 리디",
+   "url": "https://readdy.ai/",
+   "desc": "말로 설명해 홈페이지를 만듭니다",
+   "video": {
+    "yt": "YAzpdzIM2VE",
+    "date": "2026-02-24",
+    "minutes": 17,
+    "channel": "이너리드",
+    "title": "최신 Readdy AI로 왕초보도 홈페이지 만들기 완성｜단 10분만에 따라하는 미친 놀라운 사용법"
+   },
+   "tags": [
+    "홈페이지",
+    "웹사이트"
+   ]
+  },
+  {
+   "id": "t-waveon",
+   "cat": "make",
+   "name": "웨이브온",
+   "url": "https://www.waveon.io/",
+   "desc": "랜딩페이지·신청 페이지를 만드는 국산 도구",
+   "tags": [
+    "홈페이지",
+    "웹사이트"
+   ]
+  },
+  {
+   "id": "t-claude-code",
+   "cat": "make",
+   "name": "Claude Code 클로드 코드",
+   "url": "https://claude.com/ko/product/claude-code",
+   "desc": "내 컴퓨터의 파일을 직접 다루며 일하는 Claude. 다른 도구에 익숙해진 뒤에",
+   "tags": []
+  },
+  {
+   "id": "t-listly",
+   "cat": "make",
+   "name": "Listly 리스틀리",
+   "url": "https://www.listly.io/ko/",
+   "desc": "웹페이지의 표와 목록을 엑셀로 옮겨 줍니다",
+   "tags": [
+    "엑셀",
+    "데이터"
+   ]
+  }
+ ]
+}
