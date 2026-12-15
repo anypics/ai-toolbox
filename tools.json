@@ -7,18 +7,33 @@
    "id": "assist",
    "name": "기본 AI 비서",
    "ask": "AI를 하나만 쓴다면 무엇부터 써야 하나요?",
+   "subs": [
+    "대화형 AI"
+   ],
    "tips": []
   },
   {
    "id": "research",
    "name": "자료 조사·요약",
    "ask": "자료를 찾고, 긴 문서나 영상을 빨리 파악하고 싶어요",
+   "subs": [
+    "AI 검색",
+    "읽고 요약하기",
+    "새 AI 도구 찾기"
+   ],
    "tips": []
   },
   {
    "id": "docs",
    "name": "문서·발표자료",
    "ask": "보고서·번역·PPT·설명 그림을 빨리 만들고 싶어요",
+   "subs": [
+    "발표자료",
+    "글쓰기·보도자료",
+    "번역",
+    "도식·마인드맵",
+    "PDF·문서 정리"
+   ],
    "tips": [
     {
      "text": "PPT는 Claude에서도 만듭니다",
@@ -45,7 +60,12 @@
   {
    "id": "design",
    "name": "디자인·이미지",
-   "ask": "포스터·카드뉴스·썸네일·제품 사진이 필요해요",
+   "ask": "포스터·카드뉴스·썸네일에 쓸 이미지가 필요해요",
+   "subs": [
+    "템플릿으로 만들기",
+    "AI로 이미지 만들기",
+    "사진 손질"
+   ],
    "tips": [
     {
      "text": "이미지는 Gemini(나노바나나)에서도 만듭니다",
@@ -60,27 +80,100 @@
    ]
   },
   {
+   "id": "brand",
+   "name": "로고·상세페이지",
+   "ask": "이름과 로고, 제품을 소개할 화면이 필요해요",
+   "subs": [
+    "이름·로고·색",
+    "상세페이지·제품 사진"
+   ],
+   "tips": []
+  },
+  {
+   "id": "art",
+   "name": "웹툰·캐릭터·3D",
+   "ask": "그림을 못 그려도 만화·동화책·입체 모형을 만들고 싶어요",
+   "subs": [
+    "웹툰·동화책",
+    "그림·캐릭터·3D"
+   ],
+   "tips": []
+  },
+  {
    "id": "video",
    "name": "영상",
    "ask": "홍보 영상이나 쇼츠를 만들고 자막을 달고 싶어요",
+   "subs": [
+    "편집·자막",
+    "AI로 영상 만들기",
+    "쇼츠·광고 영상 자동 제작",
+    "말하는 아바타"
+   ],
    "tips": []
   },
   {
    "id": "sound",
    "name": "소리·녹음",
    "ask": "회의·강의 녹음을 글로 바꾸거나, 내레이션·배경음악이 필요해요",
+   "subs": [
+    "녹음을 글로",
+    "AI 목소리",
+    "음악"
+   ],
+   "tips": []
+  },
+  {
+   "id": "source",
+   "name": "무료 사진·글꼴·음원",
+   "ask": "저작권 걱정을 덜고 쓸 재료를 찾고 싶어요",
+   "subs": [
+    "사진·영상",
+    "글꼴",
+    "음원"
+   ],
    "tips": []
   },
   {
    "id": "study",
    "name": "연구·수업",
    "ask": "논문을 찾아 읽거나, 수업·워크숍 자료를 만들어야 해요",
+   "subs": [
+    "논문 찾고 읽기",
+    "수업·워크숍"
+   ],
    "tips": []
   },
   {
    "id": "make",
-   "name": "만들기·맡기기",
-   "ask": "코딩 없이 웹페이지·작은 도구를 만들거나, 일을 통째로 맡기고 싶어요",
+   "name": "홈페이지·앱 만들기",
+   "ask": "코딩 없이 홈페이지나 작은 앱을 만들고 싶어요",
+   "subs": [
+    "홈페이지·신청 페이지",
+    "말로 앱 만들기"
+   ],
+   "tips": []
+  },
+  {
+   "id": "auto",
+   "name": "맡기기·자동화",
+   "ask": "일을 통째로 맡기거나, 되풀이되는 일을 자동으로 돌리고 싶어요",
+   "subs": [
+    "일을 맡기는 AI",
+    "자동화·자료 모으기"
+   ],
+   "tips": []
+  },
+  {
+   "id": "promo",
+   "name": "홍보 채널",
+   "ask": "가게·공연·강좌를 지도와 검색, SNS에 알리고 싶어요",
+   "subs": [
+    "지도·매장 등록",
+    "판매·광고",
+    "체험단",
+    "키워드·검색 추세",
+    "무료로 배우는 곳"
+   ],
    "tips": []
   }
  ],
@@ -111,7 +204,8 @@
     "요약",
     "엑셀",
     "데이터"
-   ]
+   ],
+   "sub": "대화형 AI"
   },
   {
    "id": "t-claude",
@@ -137,7 +231,8 @@
     "요약",
     "엑셀",
     "데이터"
-   ]
+   ],
+   "sub": "대화형 AI"
   },
   {
    "id": "t-gemini",
@@ -158,7 +253,8 @@
     "이미지",
     "그림",
     "요약"
-   ]
+   ],
+   "sub": "대화형 AI"
   },
   {
    "id": "t-copilot",
@@ -177,7 +273,8 @@
     "보고서",
     "엑셀",
     "데이터"
-   ]
+   ],
+   "sub": "대화형 AI"
   },
   {
    "id": "t-wrtn",
@@ -192,7 +289,8 @@
     "channel": "Baekstip",
     "title": "뤼튼 AI로 유튜브 영상 요약, 뉴스 요약까지? 다양한 활용법 쉽게 알려드립니다."
    },
-   "tags": []
+   "tags": [],
+   "sub": "대화형 AI"
   },
   {
    "id": "t-perplexity",
@@ -211,7 +309,8 @@
    "tags": [
     "논문",
     "검색"
-   ]
+   ],
+   "sub": "AI 검색"
   },
   {
    "id": "t-gemini-notebook",
@@ -232,7 +331,8 @@
     "마인드맵",
     "도식",
     "순서도"
-   ]
+   ],
+   "sub": "읽고 요약하기"
   },
   {
    "id": "t-genspark",
@@ -254,7 +354,8 @@
     "슬라이드",
     "보고서",
     "검색"
-   ]
+   ],
+   "sub": "AI 검색"
   },
   {
    "id": "t-felo",
@@ -271,7 +372,8 @@
     "도식",
     "순서도",
     "검색"
-   ]
+   ],
+   "sub": "AI 검색"
   },
   {
    "id": "t-readray",
@@ -281,7 +383,8 @@
    "desc": "유튜브 영상·PDF·문서를 한국어로 요약",
    "tags": [
     "요약"
-   ]
+   ],
+   "sub": "읽고 요약하기"
   },
   {
    "id": "t-liner",
@@ -292,7 +395,8 @@
    "tags": [
     "논문",
     "검색"
-   ]
+   ],
+   "sub": "AI 검색"
   },
   {
    "id": "t-gamma",
@@ -316,7 +420,8 @@
     "보고서",
     "홈페이지",
     "웹사이트"
-   ]
+   ],
+   "sub": "발표자료"
   },
   {
    "id": "t-deepl",
@@ -326,7 +431,8 @@
    "desc": "문서 파일째 올려서 번역하는 번역기",
    "tags": [
     "번역"
-   ]
+   ],
+   "sub": "번역"
   },
   {
    "id": "t-napkin",
@@ -345,7 +451,8 @@
     "마인드맵",
     "도식",
     "순서도"
-   ]
+   ],
+   "sub": "도식·마인드맵"
   },
   {
    "id": "t-skywork",
@@ -366,7 +473,8 @@
     "피피티",
     "슬라이드",
     "보고서"
-   ]
+   ],
+   "sub": "발표자료"
   },
   {
    "id": "t-pulitzer",
@@ -377,7 +485,8 @@
    "tags": [
     "보도자료",
     "홍보"
-   ]
+   ],
+   "sub": "글쓰기·보도자료"
   },
   {
    "id": "t-whimsical",
@@ -389,7 +498,8 @@
     "마인드맵",
     "도식",
     "순서도"
-   ]
+   ],
+   "sub": "도식·마인드맵"
   },
   {
    "id": "t-diagrams",
@@ -401,7 +511,8 @@
     "마인드맵",
     "도식",
     "순서도"
-   ]
+   ],
+   "sub": "도식·마인드맵"
   },
   {
    "id": "t-canva",
@@ -432,7 +543,8 @@
     "썸네일",
     "배경제거",
     "사진"
-   ]
+   ],
+   "sub": "템플릿으로 만들기"
   },
   {
    "id": "t-miricanvas",
@@ -459,7 +571,8 @@
     "포스터",
     "카드뉴스",
     "썸네일"
-   ]
+   ],
+   "sub": "템플릿으로 만들기"
   },
   {
    "id": "t-mangoboard",
@@ -475,7 +588,8 @@
     "포스터",
     "카드뉴스",
     "썸네일"
-   ]
+   ],
+   "sub": "템플릿으로 만들기"
   },
   {
    "id": "t-midjourney",
@@ -493,7 +607,8 @@
    "tags": [
     "이미지",
     "그림"
-   ]
+   ],
+   "sub": "AI로 이미지 만들기"
   },
   {
    "id": "t-ideogram",
@@ -505,7 +620,8 @@
     "이미지",
     "그림",
     "로고"
-   ]
+   ],
+   "sub": "AI로 이미지 만들기"
   },
   {
    "id": "t-firefly",
@@ -516,18 +632,20 @@
    "tags": [
     "이미지",
     "그림"
-   ]
+   ],
+   "sub": "AI로 이미지 만들기"
   },
   {
    "id": "t-draph",
-   "cat": "design",
+   "cat": "brand",
    "name": "드랩아트",
    "url": "https://draph.art/ko",
    "desc": "제품 사진으로 상세페이지와 썸네일을 만들어 주는 국산 서비스",
    "tags": [
     "배경제거",
     "사진"
-   ]
+   ],
+   "sub": "상세페이지·제품 사진"
   },
   {
    "id": "t-pomelli",
@@ -545,7 +663,8 @@
    "tags": [
     "보도자료",
     "홍보"
-   ]
+   ],
+   "sub": "AI로 이미지 만들기"
   },
   {
    "id": "t-clipdrop",
@@ -556,7 +675,8 @@
    "tags": [
     "배경제거",
     "사진"
-   ]
+   ],
+   "sub": "사진 손질"
   },
   {
    "id": "t-iloveimg",
@@ -567,7 +687,8 @@
    "tags": [
     "배경제거",
     "사진"
-   ]
+   ],
+   "sub": "사진 손질"
   },
   {
    "id": "t-vrew",
@@ -591,7 +712,8 @@
     "성우",
     "더빙",
     "내레이션"
-   ]
+   ],
+   "sub": "편집·자막"
   },
   {
    "id": "t-capcut",
@@ -611,7 +733,8 @@
     "쇼츠",
     "릴스",
     "자막"
-   ]
+   ],
+   "sub": "편집·자막"
   },
   {
    "id": "t-flow",
@@ -629,7 +752,8 @@
    "tags": [
     "이미지",
     "그림"
-   ]
+   ],
+   "sub": "AI로 영상 만들기"
   },
   {
    "id": "t-kling",
@@ -647,7 +771,8 @@
    "tags": [
     "쇼츠",
     "릴스"
-   ]
+   ],
+   "sub": "AI로 영상 만들기"
   },
   {
    "id": "t-dreamina",
@@ -667,7 +792,8 @@
     "릴스",
     "이미지",
     "그림"
-   ]
+   ],
+   "sub": "AI로 영상 만들기"
   },
   {
    "id": "t-higgsfield",
@@ -685,7 +811,8 @@
    "tags": [
     "쇼츠",
     "릴스"
-   ]
+   ],
+   "sub": "AI로 영상 만들기"
   },
   {
    "id": "t-runway",
@@ -701,7 +828,8 @@
     "title": "Runway AI - Tutorial for Beginners in 11 MINUTES !  [ UPDATED ]",
     "lang": "en"
    },
-   "tags": []
+   "tags": [],
+   "sub": "AI로 영상 만들기"
   },
   {
    "id": "t-heygen",
@@ -718,7 +846,8 @@
    },
    "tags": [
     "아바타"
-   ]
+   ],
+   "sub": "말하는 아바타"
   },
   {
    "id": "t-videostew",
@@ -728,7 +857,8 @@
    "desc": "슬라이드를 만들듯 영상을 편집하는 국산 온라인 편집기",
    "tags": [
     "자막"
-   ]
+   ],
+   "sub": "편집·자막"
   },
   {
    "id": "t-clovanote",
@@ -748,7 +878,8 @@
     "회의록",
     "받아쓰기",
     "녹취"
-   ]
+   ],
+   "sub": "녹음을 글로"
   },
   {
    "id": "t-daglo",
@@ -760,7 +891,8 @@
     "회의록",
     "받아쓰기",
     "녹취"
-   ]
+   ],
+   "sub": "녹음을 글로"
   },
   {
    "id": "t-suno",
@@ -780,7 +912,8 @@
     "음악",
     "노래",
     "배경음악"
-   ]
+   ],
+   "sub": "음악"
   },
   {
    "id": "t-elevenlabs",
@@ -800,7 +933,8 @@
     "성우",
     "더빙",
     "내레이션"
-   ]
+   ],
+   "sub": "AI 목소리"
   },
   {
    "id": "t-typecast",
@@ -813,7 +947,8 @@
     "성우",
     "더빙",
     "내레이션"
-   ]
+   ],
+   "sub": "AI 목소리"
   },
   {
    "id": "t-clovadubbing",
@@ -826,7 +961,8 @@
     "성우",
     "더빙",
     "내레이션"
-   ]
+   ],
+   "sub": "AI 목소리"
   },
   {
    "id": "t-scispace",
@@ -844,7 +980,8 @@
    },
    "tags": [
     "논문"
-   ]
+   ],
+   "sub": "논문 찾고 읽기"
   },
   {
    "id": "t-consensus",
@@ -854,7 +991,8 @@
    "desc": "질문하면 학술 논문을 근거로 답하는 검색",
    "tags": [
     "논문"
-   ]
+   ],
+   "sub": "논문 찾고 읽기"
   },
   {
    "id": "t-elicit",
@@ -864,7 +1002,8 @@
    "desc": "여러 논문을 표로 비교하고 정리",
    "tags": [
     "논문"
-   ]
+   ],
+   "sub": "논문 찾고 읽기"
   },
   {
    "id": "t-researchrabbit",
@@ -874,7 +1013,8 @@
    "desc": "논문 한 편에서 시작해 관련 논문을 이어서 찾아 줍니다",
    "tags": [
     "논문"
-   ]
+   ],
+   "sub": "논문 찾고 읽기"
   },
   {
    "id": "t-connectedpapers",
@@ -884,7 +1024,8 @@
    "desc": "논문 사이의 관계를 그림으로 보여 줍니다",
    "tags": [
     "논문"
-   ]
+   ],
+   "sub": "논문 찾고 읽기"
   },
   {
    "id": "t-wayground",
@@ -895,7 +1036,8 @@
    "tags": [
     "퀴즈",
     "수업"
-   ]
+   ],
+   "sub": "수업·워크숍"
   },
   {
    "id": "t-magicschool",
@@ -906,7 +1048,8 @@
    "tags": [
     "퀴즈",
     "수업"
-   ]
+   ],
+   "sub": "수업·워크숍"
   },
   {
    "id": "t-inline",
@@ -917,7 +1060,8 @@
    "tags": [
     "한글",
     "hwp"
-   ]
+   ],
+   "sub": "수업·워크숍"
   },
   {
    "id": "t-aistudio",
@@ -933,11 +1077,12 @@
     "channel": "GPT PARK의 AI팩트",
     "title": "제미나이 3.1 제대로 쓰는 법! 구글 AI 스튜디오 플레이그라운드 활용 가이드"
    },
-   "tags": []
+   "tags": [],
+   "sub": "말로 앱 만들기"
   },
   {
    "id": "t-manus",
-   "cat": "make",
+   "cat": "auto",
    "name": "Manus 마누스",
    "url": "https://manus.im/",
    "desc": "조사부터 결과물까지 일을 통째로 맡기는 AI",
@@ -948,7 +1093,8 @@
     "channel": "디지털거북이",
     "title": "이제 AI가 내 대신 일합니다! 왕초보도 진짜 쉽게 쓰는 만능 AI '마누스' 100% 활용법(Manus AI)"
    },
-   "tags": []
+   "tags": [],
+   "sub": "일을 맡기는 AI"
   },
   {
    "id": "t-lovable",
@@ -966,7 +1112,8 @@
    "tags": [
     "홈페이지",
     "웹사이트"
-   ]
+   ],
+   "sub": "말로 앱 만들기"
   },
   {
    "id": "t-replit",
@@ -984,7 +1131,8 @@
    "tags": [
     "홈페이지",
     "웹사이트"
-   ]
+   ],
+   "sub": "말로 앱 만들기"
   },
   {
    "id": "t-readdy",
@@ -1002,7 +1150,8 @@
    "tags": [
     "홈페이지",
     "웹사이트"
-   ]
+   ],
+   "sub": "홈페이지·신청 페이지"
   },
   {
    "id": "t-waveon",
@@ -1013,25 +1162,1407 @@
    "tags": [
     "홈페이지",
     "웹사이트"
-   ]
+   ],
+   "sub": "홈페이지·신청 페이지"
   },
   {
    "id": "t-claude-code",
-   "cat": "make",
+   "cat": "auto",
    "name": "Claude Code 클로드 코드",
    "url": "https://claude.com/ko/product/claude-code",
    "desc": "내 컴퓨터의 파일을 직접 다루며 일하는 Claude. 다른 도구에 익숙해진 뒤에",
-   "tags": []
+   "tags": [],
+   "sub": "일을 맡기는 AI"
   },
   {
    "id": "t-listly",
-   "cat": "make",
+   "cat": "auto",
    "name": "Listly 리스틀리",
    "url": "https://www.listly.io/ko/",
    "desc": "웹페이지의 표와 목록을 엑셀로 옮겨 줍니다",
    "tags": [
     "엑셀",
     "데이터"
+   ],
+   "sub": "자동화·자료 모으기"
+  },
+  {
+   "id": "t-grok",
+   "cat": "assist",
+   "sub": "대화형 AI",
+   "name": "Grok 그록",
+   "url": "https://grok.com/",
+   "desc": "웹과 X(옛 트위터)의 최신 글까지 찾아 답하는 AI",
+   "tags": []
+  },
+  {
+   "id": "t-adot",
+   "cat": "assist",
+   "sub": "대화형 AI",
+   "name": "에이닷",
+   "url": "https://adot.ai/multillm",
+   "desc": "SK텔레콤의 AI. 여러 AI에게 한곳에서 묻고, 노트로 정리합니다",
+   "tags": []
+  },
+  {
+   "id": "t-chatpdf",
+   "cat": "research",
+   "sub": "읽고 요약하기",
+   "name": "ChatPDF",
+   "url": "https://www.chatpdf.com/ko",
+   "desc": "PDF를 올리고 내용을 물어보면 답해 줍니다",
+   "tags": [
+    "논문",
+    "요약"
+   ]
+  },
+  {
+   "id": "t-mapify",
+   "cat": "research",
+   "sub": "읽고 요약하기",
+   "name": "Mapify",
+   "url": "https://mapify.so/ko",
+   "desc": "PDF·유튜브·웹페이지를 마인드맵으로 요약해 줍니다",
+   "tags": [
+    "마인드맵",
+    "요약"
+   ]
+  },
+  {
+   "id": "t-futuretools",
+   "cat": "research",
+   "sub": "새 AI 도구 찾기",
+   "name": "Future Tools",
+   "url": "https://futuretools.io/",
+   "desc": "새로 나온 AI 도구와 소식을 모아 보여 줍니다. 영어",
+   "tags": []
+  },
+  {
+   "id": "t-aixploria",
+   "cat": "research",
+   "sub": "새 AI 도구 찾기",
+   "name": "AIxploria",
+   "url": "https://www.aixploria.com/",
+   "desc": "AI 도구를 분야별로 정리한 목록. 영어",
+   "tags": []
+  },
+  {
+   "id": "t-aippt",
+   "cat": "docs",
+   "sub": "발표자료",
+   "name": "AiPPT",
+   "url": "https://www.aippt.com/",
+   "desc": "주제나 글을 넣으면 슬라이드로 만들어 줍니다",
+   "tags": [
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드"
+   ]
+  },
+  {
+   "id": "t-pitch",
+   "cat": "docs",
+   "sub": "발표자료",
+   "name": "Pitch 피치",
+   "url": "https://pitch.com/",
+   "desc": "여럿이 함께 고치며 만드는 발표자료 도구",
+   "tags": [
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드"
+   ]
+  },
+  {
+   "id": "t-slidesgo",
+   "cat": "docs",
+   "sub": "발표자료",
+   "name": "Slidesgo 슬라이드고",
+   "url": "https://slidesgo.com/",
+   "desc": "파워포인트·구글 슬라이드용 템플릿 모음",
+   "tags": [
+    "발표자료",
+    "ppt",
+    "피피티",
+    "슬라이드",
+    "템플릿"
+   ]
+  },
+  {
+   "id": "t-visme",
+   "cat": "docs",
+   "sub": "발표자료",
+   "name": "Visme",
+   "url": "https://visme.co/",
+   "desc": "발표자료·보고서·인포그래픽을 템플릿으로 만듭니다",
+   "tags": [
+    "발표자료",
+    "ppt",
+    "슬라이드",
+    "인포그래픽"
+   ]
+  },
+  {
+   "id": "t-typeit",
+   "cat": "docs",
+   "sub": "글쓰기·보도자료",
+   "name": "타입잇",
+   "url": "https://typeit.ai/",
+   "desc": "블로그 글·SNS 문구·광고 문구를 한국어로 써 줍니다",
+   "tags": [
+    "블로그",
+    "카피",
+    "광고"
+   ]
+  },
+  {
+   "id": "t-gazet",
+   "cat": "docs",
+   "sub": "글쓰기·보도자료",
+   "name": "가제트AI",
+   "url": "https://gazet.ai/",
+   "desc": "블로그 글과 이미지, 키워드 추천을 한 번에",
+   "tags": [
+    "블로그",
+    "키워드"
+   ]
+  },
+  {
+   "id": "t-prlink",
+   "cat": "docs",
+   "sub": "글쓰기·보도자료",
+   "name": "PR링크",
+   "url": "https://prlink.co.kr/ai-service/",
+   "desc": "보도자료 초안 쓰기를 돕는 국내 서비스",
+   "tags": [
+    "보도자료",
+    "홍보"
+   ]
+  },
+  {
+   "id": "t-papago",
+   "cat": "docs",
+   "sub": "번역",
+   "name": "파파고",
+   "url": "https://papago.naver.com/",
+   "desc": "네이버의 번역기",
+   "tags": [
+    "번역"
+   ]
+  },
+  {
+   "id": "t-xmind",
+   "cat": "docs",
+   "sub": "도식·마인드맵",
+   "name": "Xmind 엑스마인드",
+   "url": "https://xmind.com/",
+   "desc": "생각을 가지로 펼치는 마인드맵 프로그램",
+   "tags": [
+    "마인드맵"
+   ]
+  },
+  {
+   "id": "t-edraw",
+   "cat": "docs",
+   "sub": "도식·마인드맵",
+   "name": "Edraw 이드로우",
+   "url": "https://www.edrawsoft.com/kr/",
+   "desc": "조직도·순서도·평면도·마인드맵 템플릿이 많은 프로그램",
+   "tags": [
+    "마인드맵",
+    "순서도",
+    "조직도"
+   ]
+  },
+  {
+   "id": "t-ilovepdf",
+   "cat": "docs",
+   "sub": "PDF·문서 정리",
+   "name": "iLovePDF",
+   "url": "https://www.ilovepdf.com/ko",
+   "desc": "PDF 합치기·나누기·용량 줄이기·변환",
+   "tags": [
+    "pdf",
+    "변환"
+   ]
+  },
+  {
+   "id": "t-smallpdf",
+   "cat": "docs",
+   "sub": "PDF·문서 정리",
+   "name": "Smallpdf",
+   "url": "https://smallpdf.com/kr",
+   "desc": "PDF를 워드·엑셀로 바꾸거나 편집합니다",
+   "tags": [
+    "pdf",
+    "변환"
+   ]
+  },
+  {
+   "id": "t-notion",
+   "cat": "docs",
+   "sub": "PDF·문서 정리",
+   "name": "Notion 노션",
+   "url": "https://www.notion.com/ko",
+   "desc": "메모·자료·일정을 한곳에 쌓고 함께 쓰는 문서 도구",
+   "tags": [
+    "메모",
+    "협업",
+    "회의록"
+   ]
+  },
+  {
+   "id": "t-msdesigner",
+   "cat": "design",
+   "sub": "템플릿으로 만들기",
+   "name": "Microsoft Designer",
+   "url": "https://designer.microsoft.com/",
+   "desc": "SNS 게시물·초대장·엽서를 만드는 마이크로소프트의 디자인 도구",
+   "tags": [
+    "이미지",
+    "포스터",
+    "카드뉴스"
+   ]
+  },
+  {
+   "id": "t-figma",
+   "cat": "design",
+   "sub": "템플릿으로 만들기",
+   "name": "Figma 피그마",
+   "url": "https://www.figma.com/ko-kr/",
+   "desc": "여럿이 한 화면에서 작업하는 전문 디자인 도구",
+   "tags": [
+    "디자인",
+    "협업",
+    "발표자료"
+   ]
+  },
+  {
+   "id": "t-bingimage",
+   "cat": "design",
+   "sub": "AI로 이미지 만들기",
+   "name": "Bing Image Creator",
+   "url": "https://www.bing.com/images/create",
+   "desc": "글로 설명하면 그림을 그려 주는 마이크로소프트의 도구",
+   "tags": [
+    "이미지",
+    "그림"
+   ]
+  },
+  {
+   "id": "t-leonardo",
+   "cat": "design",
+   "sub": "AI로 이미지 만들기",
+   "name": "Leonardo 레오나르도",
+   "url": "https://leonardo.ai/",
+   "desc": "여러 화풍의 이미지를 만드는 창작용 AI",
+   "tags": [
+    "이미지",
+    "그림"
+   ]
+  },
+  {
+   "id": "t-krea",
+   "cat": "design",
+   "sub": "AI로 이미지 만들기",
+   "name": "Krea 크레아",
+   "url": "https://www.krea.ai/",
+   "desc": "이미지·영상을 만들고 화질까지 높이는 작업실",
+   "tags": [
+    "이미지",
+    "그림",
+    "영상"
+   ]
+  },
+  {
+   "id": "t-piclumen",
+   "cat": "design",
+   "sub": "AI로 이미지 만들기",
+   "name": "PicLumen 픽루멘",
+   "url": "https://www.piclumen.com/",
+   "desc": "여러 AI 모델을 골라 이미지와 영상을 만듭니다",
+   "tags": [
+    "이미지",
+    "그림"
+   ]
+  },
+  {
+   "id": "t-bbanana",
+   "cat": "design",
+   "sub": "AI로 이미지 만들기",
+   "name": "빠나나 AI",
+   "url": "https://bbanana.ai/",
+   "desc": "이미지·영상·음성 AI를 한국어 화면 한곳에서 골라 씁니다",
+   "tags": [
+    "이미지",
+    "그림",
+    "영상"
+   ]
+  },
+  {
+   "id": "t-photopea",
+   "cat": "design",
+   "sub": "사진 손질",
+   "name": "Photopea 포토피아",
+   "url": "https://www.photopea.com/",
+   "desc": "설치 없이 인터넷 창에서 쓰는 사진 편집기",
+   "tags": [
+    "이미지",
+    "포토샵"
+   ]
+  },
+  {
+   "id": "t-pixelcut",
+   "cat": "design",
+   "sub": "사진 손질",
+   "name": "Pixelcut 픽셀컷",
+   "url": "https://www.pixelcut.ai/",
+   "desc": "배경 제거 같은 사진 손질을 간단하게",
+   "tags": [
+    "이미지",
+    "누끼",
+    "배경"
+   ]
+  },
+  {
+   "id": "t-cleanup",
+   "cat": "design",
+   "sub": "사진 손질",
+   "name": "Cleanup.pictures",
+   "url": "https://cleanup.pictures/",
+   "desc": "사진 속 사람·글자·물건을 지웁니다",
+   "tags": [
+    "이미지",
+    "지우기"
+   ]
+  },
+  {
+   "id": "t-evoto",
+   "cat": "design",
+   "sub": "사진 손질",
+   "name": "Evoto 이보토",
+   "url": "https://www.evoto.ai/",
+   "desc": "인물 사진 보정에 강한 편집 프로그램",
+   "tags": [
+    "이미지",
+    "보정",
+    "인물"
+   ]
+  },
+  {
+   "id": "t-logopolly",
+   "cat": "brand",
+   "sub": "이름·로고·색",
+   "name": "로고폴리",
+   "url": "https://logopolly.com/",
+   "desc": "5분 만에 로고를 만드는 한국어 서비스",
+   "tags": [
+    "로고"
+   ]
+  },
+  {
+   "id": "t-looka",
+   "cat": "brand",
+   "sub": "이름·로고·색",
+   "name": "Looka 루카",
+   "url": "https://looka.com/",
+   "desc": "회사 이름을 넣으면 로고와 명함 시안을 보여 줍니다",
+   "tags": [
+    "로고",
+    "명함"
+   ]
+  },
+  {
+   "id": "t-brandmark",
+   "cat": "brand",
+   "sub": "이름·로고·색",
+   "name": "Brandmark 브랜드마크",
+   "url": "https://brandmark.io/",
+   "desc": "로고·명함·SNS 이미지를 한 벌로 만듭니다",
+   "tags": [
+    "로고",
+    "명함"
+   ]
+  },
+  {
+   "id": "t-designcom",
+   "cat": "brand",
+   "sub": "이름·로고·색",
+   "name": "Design.com",
+   "url": "https://www.design.com/logo-maker",
+   "desc": "로고 시안을 많이 뽑아 비교할 때",
+   "tags": [
+    "로고"
+   ]
+  },
+  {
+   "id": "t-namelix",
+   "cat": "brand",
+   "sub": "이름·로고·색",
+   "name": "Namelix 네임릭스",
+   "url": "https://namelix.com/",
+   "desc": "짧고 기억하기 쉬운 영어 상호를 지어 줍니다",
+   "tags": [
+    "이름",
+    "네이밍",
+    "로고"
+   ]
+  },
+  {
+   "id": "t-huemint",
+   "cat": "brand",
+   "sub": "이름·로고·색",
+   "name": "Huemint 휴민트",
+   "url": "https://huemint.com/",
+   "desc": "어울리는 색 조합을 추천합니다",
+   "tags": [
+    "색",
+    "배색"
+   ]
+  },
+  {
+   "id": "t-hookable",
+   "cat": "brand",
+   "sub": "상세페이지·제품 사진",
+   "name": "후커블",
+   "url": "https://hookable.ai/",
+   "desc": "제품 사진 한 장으로 상세페이지를 만드는 국내 서비스",
+   "tags": [
+    "상세페이지",
+    "쇼핑몰"
+   ]
+  },
+  {
+   "id": "t-gency",
+   "cat": "brand",
+   "sub": "상세페이지·제품 사진",
+   "name": "젠시 GENCY",
+   "url": "https://gency.ai/ko",
+   "desc": "이미지를 올리면 상세페이지를 만들어 줍니다",
+   "tags": [
+    "상세페이지",
+    "쇼핑몰"
+   ]
+  },
+  {
+   "id": "t-pebblely",
+   "cat": "brand",
+   "sub": "상세페이지·제품 사진",
+   "name": "Pebblely 페블리",
+   "url": "https://pebblely.com/",
+   "desc": "제품 사진에 어울리는 배경을 만들어 줍니다",
+   "tags": [
+    "제품 사진",
+    "배경"
+   ]
+  },
+  {
+   "id": "t-flair",
+   "cat": "brand",
+   "sub": "상세페이지·제품 사진",
+   "name": "Flair 플레어",
+   "url": "https://flair.ai/",
+   "desc": "끌어다 놓으며 스튜디오 같은 제품 사진을 만듭니다",
+   "tags": [
+    "제품 사진",
+    "쇼핑몰"
+   ]
+  },
+  {
+   "id": "t-shots",
+   "cat": "brand",
+   "sub": "상세페이지·제품 사진",
+   "name": "Shots",
+   "url": "https://shots.so/",
+   "desc": "화면 캡처를 휴대폰·노트북 목업에 넣어 줍니다",
+   "tags": [
+    "목업",
+    "캡처"
+   ]
+  },
+  {
+   "id": "t-tooning",
+   "cat": "art",
+   "sub": "웹툰·동화책",
+   "name": "투닝",
+   "url": "https://tooning.io/",
+   "desc": "캐릭터와 말풍선을 골라 웹툰을 만드는 국내 도구",
+   "tags": [
+    "웹툰",
+    "만화",
+    "캐릭터"
+   ]
+  },
+  {
+   "id": "t-anifusion",
+   "cat": "art",
+   "sub": "웹툰·동화책",
+   "name": "Anifusion 애니퓨전",
+   "url": "https://anifusion.ai/",
+   "desc": "이야기를 넣으면 만화 페이지로 그려 줍니다",
+   "tags": [
+    "웹툰",
+    "만화"
+   ]
+  },
+  {
+   "id": "t-readkidz",
+   "cat": "art",
+   "sub": "웹툰·동화책",
+   "name": "ReadKidz 리드키즈",
+   "url": "https://www.readkidz.com/",
+   "desc": "글과 그림이 있는 어린이 동화책을 만듭니다",
+   "tags": [
+    "동화책",
+    "그림책"
+   ]
+  },
+  {
+   "id": "t-autodraw",
+   "cat": "art",
+   "sub": "그림·캐릭터·3D",
+   "name": "AutoDraw 오토드로우",
+   "url": "https://www.autodraw.com/",
+   "desc": "대충 그려도 반듯한 그림으로 바꿔 주는 구글 도구",
+   "tags": [
+    "그림",
+    "아이콘"
+   ]
+  },
+  {
+   "id": "t-animdraw",
+   "cat": "art",
+   "sub": "그림·캐릭터·3D",
+   "name": "Animated Drawings",
+   "url": "https://sketch.metademolab.com/",
+   "desc": "손으로 그린 캐릭터를 움직이게 해 주는 메타의 실험 서비스",
+   "tags": [
+    "그림",
+    "캐릭터",
+    "움직이는"
+   ]
+  },
+  {
+   "id": "t-artbreeder",
+   "cat": "art",
+   "sub": "그림·캐릭터·3D",
+   "name": "Artbreeder 아트브리더",
+   "url": "https://www.artbreeder.com/",
+   "desc": "이미지를 섞어 새 인물·풍경을 만듭니다",
+   "tags": [
+    "그림",
+    "캐릭터"
+   ]
+  },
+  {
+   "id": "t-vizcom",
+   "cat": "art",
+   "sub": "그림·캐릭터·3D",
+   "name": "Vizcom 비즈컴",
+   "url": "https://vizcom.com/",
+   "desc": "제품 스케치를 실제 같은 3D 그림으로 바꿔 줍니다",
+   "tags": [
+    "스케치",
+    "제품 디자인"
+   ]
+  },
+  {
+   "id": "t-meshy",
+   "cat": "art",
+   "sub": "그림·캐릭터·3D",
+   "name": "Meshy 메시",
+   "url": "https://www.meshy.ai/",
+   "desc": "글이나 사진으로 3D 모형을 만듭니다",
+   "tags": [
+    "3d",
+    "모형"
+   ]
+  },
+  {
+   "id": "t-filmora",
+   "cat": "video",
+   "sub": "편집·자막",
+   "name": "Filmora 필모라",
+   "url": "https://filmora.wondershare.kr/",
+   "desc": "초보자도 다루기 쉬운 영상 편집 프로그램. 자동 자막도 됩니다",
+   "tags": [
+    "자막",
+    "쇼츠",
+    "유튜브"
+   ]
+  },
+  {
+   "id": "t-invideo",
+   "cat": "video",
+   "sub": "편집·자막",
+   "name": "InVideo 인비디오",
+   "url": "https://invideo.io/",
+   "desc": "말로 설명하면 영상을 만들고 편집해 줍니다",
+   "tags": [
+    "쇼츠",
+    "릴스"
+   ]
+  },
+  {
+   "id": "t-hailuo",
+   "cat": "video",
+   "sub": "AI로 영상 만들기",
+   "name": "Hailuo 하이루오",
+   "url": "https://hailuoai.video/",
+   "desc": "글이나 사진에서 짧은 영상을 만듭니다",
+   "tags": [
+    "쇼츠",
+    "릴스"
+   ]
+  },
+  {
+   "id": "t-pika",
+   "cat": "video",
+   "sub": "AI로 영상 만들기",
+   "name": "Pika 피카",
+   "url": "https://pika.art/",
+   "desc": "영상·이미지·소리를 함께 만드는 AI",
+   "tags": [
+    "쇼츠",
+    "릴스"
+   ]
+  },
+  {
+   "id": "t-luma",
+   "cat": "video",
+   "sub": "AI로 영상 만들기",
+   "name": "Luma 루마",
+   "url": "https://lumalabs.ai/",
+   "desc": "영상과 이미지를 만드는 창작용 AI",
+   "tags": [
+    "쇼츠",
+    "릴스"
+   ]
+  },
+  {
+   "id": "t-pollo",
+   "cat": "video",
+   "sub": "AI로 영상 만들기",
+   "name": "Pollo 폴로",
+   "url": "https://pollo.ai/",
+   "desc": "여러 영상 AI를 한곳에서 골라 씁니다. 템플릿이 많습니다",
+   "tags": [
+    "쇼츠",
+    "릴스"
+   ]
+  },
+  {
+   "id": "t-topview",
+   "cat": "video",
+   "sub": "쇼츠·광고 영상 자동 제작",
+   "name": "Topview 탑뷰",
+   "url": "https://www.topview.ai/ko",
+   "desc": "상품 주소나 대본으로 광고 영상을 만듭니다",
+   "tags": [
+    "쇼츠",
+    "광고",
+    "쇼핑몰"
+   ]
+  },
+  {
+   "id": "t-vcat",
+   "cat": "video",
+   "sub": "쇼츠·광고 영상 자동 제작",
+   "name": "브이캣",
+   "url": "https://vcat.ai/",
+   "desc": "광고 배너·영상 소재 제작부터 광고 운영까지 맡는 국내 서비스",
+   "tags": [
+    "쇼츠",
+    "광고",
+    "배너"
+   ]
+  },
+  {
+   "id": "t-pictory",
+   "cat": "video",
+   "sub": "쇼츠·광고 영상 자동 제작",
+   "name": "Pictory 픽토리",
+   "url": "https://pictory.ai/",
+   "desc": "대본·웹 주소·파워포인트를 영상으로 바꿔 줍니다",
+   "tags": [
+    "쇼츠",
+    "자막"
+   ]
+  },
+  {
+   "id": "t-fliki",
+   "cat": "video",
+   "sub": "쇼츠·광고 영상 자동 제작",
+   "name": "Fliki 플리키",
+   "url": "https://fliki.ai/",
+   "desc": "글이나 블로그를 AI 목소리가 붙은 영상으로",
+   "tags": [
+    "쇼츠",
+    "내레이션"
+   ]
+  },
+  {
+   "id": "t-synthesia",
+   "cat": "video",
+   "sub": "말하는 아바타",
+   "name": "Synthesia 신디시아",
+   "url": "https://www.synthesia.io/",
+   "desc": "사내 교육·안내 영상에 많이 쓰는 아바타 영상 도구",
+   "tags": [
+    "아바타",
+    "교육 영상"
+   ]
+  },
+  {
+   "id": "t-did",
+   "cat": "video",
+   "sub": "말하는 아바타",
+   "name": "D-ID",
+   "url": "https://www.d-id.com/",
+   "desc": "AI 인물이 말하는 영상을 만듭니다",
+   "tags": [
+    "아바타"
+   ]
+  },
+  {
+   "id": "t-aistudios",
+   "cat": "video",
+   "sub": "말하는 아바타",
+   "name": "AI 스튜디오스",
+   "url": "https://www.aistudios.com/ko",
+   "desc": "딥브레인AI의 아바타 영상 도구. 한국어 화면을 갖췄습니다",
+   "tags": [
+    "아바타",
+    "더빙"
+   ]
+  },
+  {
+   "id": "t-tldv",
+   "cat": "sound",
+   "sub": "녹음을 글로",
+   "name": "tl;dv",
+   "url": "https://tldv.io/ko",
+   "desc": "줌·구글 미트·팀즈 회의를 녹화하고 요약해 줍니다",
+   "tags": [
+    "회의록",
+    "화상회의"
+   ]
+  },
+  {
+   "id": "t-flowmusic",
+   "cat": "sound",
+   "sub": "음악",
+   "name": "Google Flow Music",
+   "url": "https://www.flowmusic.app/",
+   "desc": "구글의 음악 생성 도구(옛 리퓨전). 노래를 만들고 고칩니다",
+   "tags": [
+    "음악",
+    "노래",
+    "배경음악"
+   ]
+  },
+  {
+   "id": "t-aiva",
+   "cat": "sound",
+   "sub": "음악",
+   "name": "AIVA 아이바",
+   "url": "https://www.aiva.ai/",
+   "desc": "작곡을 돕는 AI. 배경음악에 알맞습니다",
+   "tags": [
+    "음악",
+    "배경음악"
+   ]
+  },
+  {
+   "id": "t-pexels",
+   "cat": "source",
+   "sub": "사진·영상",
+   "name": "Pexels 펙셀스",
+   "url": "https://www.pexels.com/ko-kr/",
+   "desc": "무료로 쓰는 사진과 영상. 한국어로 찾을 수 있습니다",
+   "tags": [
+    "무료 이미지",
+    "사진"
+   ]
+  },
+  {
+   "id": "t-pixabay",
+   "cat": "source",
+   "sub": "사진·영상",
+   "name": "Pixabay 픽사베이",
+   "url": "https://pixabay.com/ko/",
+   "desc": "무료 사진·일러스트·영상·음악 모음",
+   "tags": [
+    "무료 이미지",
+    "사진",
+    "배경음악"
+   ]
+  },
+  {
+   "id": "t-unsplash",
+   "cat": "source",
+   "sub": "사진·영상",
+   "name": "Unsplash 언스플래시",
+   "url": "https://unsplash.com/ko",
+   "desc": "분위기 있는 사진이 많은 무료 사진 모음",
+   "tags": [
+    "무료 이미지",
+    "사진"
+   ]
+  },
+  {
+   "id": "t-gongu",
+   "cat": "source",
+   "sub": "사진·영상",
+   "name": "공유마당",
+   "url": "https://gongu.copyright.or.kr/",
+   "desc": "한국저작권위원회가 운영하는 무료 저작물 모음. 이용 조건을 확인하고 쓰세요",
+   "tags": [
+    "무료 이미지",
+    "사진",
+    "저작권",
+    "음원",
+    "글꼴"
+   ]
+  },
+  {
+   "id": "t-noonnu",
+   "cat": "source",
+   "sub": "글꼴",
+   "name": "눈누",
+   "url": "https://noonnu.cc/",
+   "desc": "상업용으로도 쓸 수 있는 무료 한글 글꼴 모음. 이용 범위는 글꼴마다 확인하세요",
+   "tags": [
+    "폰트",
+    "글꼴"
+   ]
+  },
+  {
+   "id": "t-zzal",
+   "cat": "source",
+   "sub": "음원",
+   "name": "짤 스튜디오",
+   "url": "https://zzal.studio/",
+   "desc": "쇼츠에 쓸 배경음악을 찾는 국내 서비스",
+   "tags": [
+    "배경음악",
+    "쇼츠"
+   ]
+  },
+  {
+   "id": "t-artlist",
+   "cat": "source",
+   "sub": "음원",
+   "name": "Artlist 아트리스트",
+   "url": "https://artlist.io/",
+   "desc": "유료 음원·영상 소재를 구독해서 쓰는 곳",
+   "tags": [
+    "배경음악",
+    "효과음"
+   ]
+  },
+  {
+   "id": "t-scholar",
+   "cat": "study",
+   "sub": "논문 찾고 읽기",
+   "name": "구글 학술검색",
+   "url": "https://scholar.google.com/",
+   "desc": "논문을 찾는 가장 기본적인 출발점",
+   "tags": [
+    "논문"
+   ]
+  },
+  {
+   "id": "t-riss",
+   "cat": "study",
+   "sub": "논문 찾고 읽기",
+   "name": "RISS 학술연구정보서비스",
+   "url": "https://www.riss.kr/",
+   "desc": "국내 학위논문과 학술지 논문을 찾는 곳",
+   "tags": [
+    "논문",
+    "학위논문"
+   ]
+  },
+  {
+   "id": "t-zotero",
+   "cat": "study",
+   "sub": "논문 찾고 읽기",
+   "name": "Zotero 조테로",
+   "url": "https://www.zotero.org/",
+   "desc": "논문을 모아 두고 참고문헌을 자동으로 달아 주는 무료 프로그램",
+   "tags": [
+    "논문",
+    "참고문헌",
+    "인용"
+   ]
+  },
+  {
+   "id": "t-litmaps",
+   "cat": "study",
+   "sub": "논문 찾고 읽기",
+   "name": "Litmaps 리트맵스",
+   "url": "https://www.litmaps.com/",
+   "desc": "논문의 인용 관계를 지도로 보여 줍니다",
+   "tags": [
+    "논문"
+   ]
+  },
+  {
+   "id": "t-brisk",
+   "cat": "study",
+   "sub": "수업·워크숍",
+   "name": "Brisk 브리스크",
+   "url": "https://www.briskteaching.com/",
+   "desc": "수업 자료를 만들고 학생별로 맞춰 주는 교사용 AI",
+   "tags": [
+    "수업"
+   ]
+  },
+  {
+   "id": "t-diffit",
+   "cat": "study",
+   "sub": "수업·워크숍",
+   "name": "Diffit 디핏",
+   "url": "https://web.diffit.me/",
+   "desc": "읽기 자료를 학습자 수준에 맞게 바꿔 줍니다",
+   "tags": [
+    "수업"
+   ]
+  },
+  {
+   "id": "t-kahoot",
+   "cat": "study",
+   "sub": "수업·워크숍",
+   "name": "Kahoot! 카훗",
+   "url": "https://kahoot.com/",
+   "desc": "게임처럼 함께 푸는 퀴즈",
+   "tags": [
+    "수업",
+    "퀴즈"
+   ]
+  },
+  {
+   "id": "t-mentimeter",
+   "cat": "study",
+   "sub": "수업·워크숍",
+   "name": "Mentimeter 멘티미터",
+   "url": "https://www.mentimeter.com/",
+   "desc": "강의 중에 투표·질문·퀴즈를 받습니다",
+   "tags": [
+    "수업",
+    "투표",
+    "설문"
+   ]
+  },
+  {
+   "id": "t-padlet",
+   "cat": "study",
+   "sub": "수업·워크숍",
+   "name": "Padlet 패들렛",
+   "url": "https://padlet.com/",
+   "desc": "참가자가 글과 사진을 함께 붙이는 온라인 게시판",
+   "tags": [
+    "수업",
+    "협업"
+   ]
+  },
+  {
+   "id": "t-framer",
+   "cat": "make",
+   "sub": "홈페이지·신청 페이지",
+   "name": "Framer 프레이머",
+   "url": "https://www.framer.com/",
+   "desc": "디자인이 세련된 홈페이지를 만드는 도구",
+   "tags": [
+    "홈페이지",
+    "웹사이트"
+   ]
+  },
+  {
+   "id": "t-wix",
+   "cat": "make",
+   "sub": "홈페이지·신청 페이지",
+   "name": "Wix 윅스",
+   "url": "https://ko.wix.com/ai-website-builder",
+   "desc": "질문에 답하면 홈페이지를 만들어 줍니다. 한국어 화면",
+   "tags": [
+    "홈페이지",
+    "웹사이트"
+   ]
+  },
+  {
+   "id": "t-webflow",
+   "cat": "make",
+   "sub": "홈페이지·신청 페이지",
+   "name": "Webflow 웹플로우",
+   "url": "https://webflow.com/",
+   "desc": "세밀하게 꾸밀 수 있는 전문가용 홈페이지 도구",
+   "tags": [
+    "홈페이지",
+    "웹사이트"
+   ]
+  },
+  {
+   "id": "t-runmoa",
+   "cat": "make",
+   "sub": "홈페이지·신청 페이지",
+   "name": "런모아",
+   "url": "https://www.runmoa.com/",
+   "desc": "상품·콘텐츠 판매와 결제까지 되는 국내 브랜드 플랫폼",
+   "tags": [
+    "홈페이지",
+    "웹사이트",
+    "판매"
+   ]
+  },
+  {
+   "id": "t-tally",
+   "cat": "make",
+   "sub": "홈페이지·신청 페이지",
+   "name": "Tally 탈리",
+   "url": "https://tally.so/",
+   "desc": "신청서·설문을 문서 쓰듯 만듭니다",
+   "tags": [
+    "설문",
+    "신청서"
+   ]
+  },
+  {
+   "id": "t-bolt",
+   "cat": "make",
+   "sub": "말로 앱 만들기",
+   "name": "Bolt 볼트",
+   "url": "https://bolt.new/",
+   "desc": "말로 설명해 웹사이트와 앱을 만듭니다",
+   "tags": [
+    "홈페이지",
+    "웹사이트",
+    "앱"
+   ]
+  },
+  {
+   "id": "t-v0",
+   "cat": "make",
+   "sub": "말로 앱 만들기",
+   "name": "v0",
+   "url": "https://v0.app/",
+   "desc": "말로 설명하면 웹 화면을 만들어 주는 버셀의 도구",
+   "tags": [
+    "홈페이지",
+    "웹사이트",
+    "앱"
+   ]
+  },
+  {
+   "id": "t-base44",
+   "cat": "make",
+   "sub": "말로 앱 만들기",
+   "name": "Base44",
+   "url": "https://base44.com/",
+   "desc": "아이디어를 말로 적어 작동하는 앱으로",
+   "tags": [
+    "앱",
+    "웹사이트"
+   ]
+  },
+  {
+   "id": "t-stitch",
+   "cat": "make",
+   "sub": "말로 앱 만들기",
+   "name": "Google Stitch 스티치",
+   "url": "https://stitch.google.com/",
+   "desc": "앱과 웹의 화면 디자인을 만들어 주는 구글 도구",
+   "tags": [
+    "앱",
+    "화면 디자인"
+   ]
+  },
+  {
+   "id": "t-cursor",
+   "cat": "auto",
+   "sub": "일을 맡기는 AI",
+   "name": "Cursor 커서",
+   "url": "https://cursor.com/",
+   "desc": "개발자가 많이 쓰는 AI 코딩 도구. 익숙해진 뒤에",
+   "tags": [
+    "코딩"
+   ]
+  },
+  {
+   "id": "t-youware",
+   "cat": "auto",
+   "sub": "일을 맡기는 AI",
+   "name": "YouWare 유웨어",
+   "url": "https://www.youware.com/",
+   "desc": "조사·발표자료·웹페이지를 맡기는 AI",
+   "tags": [
+    "발표자료",
+    "홈페이지"
+   ]
+  },
+  {
+   "id": "t-zapier",
+   "cat": "auto",
+   "sub": "자동화·자료 모으기",
+   "name": "Zapier 재피어",
+   "url": "https://zapier.com/",
+   "desc": "서로 다른 앱을 이어 되풀이되는 일을 자동으로",
+   "tags": [
+    "자동화"
+   ]
+  },
+  {
+   "id": "t-makecom",
+   "cat": "auto",
+   "sub": "자동화·자료 모으기",
+   "name": "Make 메이크",
+   "url": "https://www.make.com/",
+   "desc": "그림을 잇듯 자동화 순서를 만드는 도구",
+   "tags": [
+    "자동화"
+   ]
+  },
+  {
+   "id": "t-n8n",
+   "cat": "auto",
+   "sub": "자동화·자료 모으기",
+   "name": "n8n",
+   "url": "https://n8n.io/",
+   "desc": "더 깊이 다루고 싶은 분을 위한 자동화 도구",
+   "tags": [
+    "자동화"
+   ]
+  },
+  {
+   "id": "t-browseai",
+   "cat": "auto",
+   "sub": "자동화·자료 모으기",
+   "name": "Browse AI",
+   "url": "https://www.browse.ai/",
+   "desc": "웹페이지의 자료를 정해 둔 때에 모아 줍니다",
+   "tags": [
+    "크롤링",
+    "엑셀"
+   ]
+  },
+  {
+   "id": "t-smartplace",
+   "cat": "promo",
+   "sub": "지도·매장 등록",
+   "name": "네이버 스마트플레이스",
+   "url": "https://new.smartplace.naver.com/",
+   "desc": "네이버 지도와 검색에 우리 가게·공간을 등록합니다",
+   "tags": [
+    "지도",
+    "가게",
+    "예약"
+   ]
+  },
+  {
+   "id": "t-gbp",
+   "cat": "promo",
+   "sub": "지도·매장 등록",
+   "name": "구글 비즈니스 프로필",
+   "url": "https://business.google.com/kr/business-profile/",
+   "desc": "구글 지도와 검색에 등록합니다. 외국인 손님이 있다면",
+   "tags": [
+    "지도",
+    "가게"
+   ]
+  },
+  {
+   "id": "t-kakaobiz",
+   "cat": "promo",
+   "sub": "지도·매장 등록",
+   "name": "카카오비즈니스",
+   "url": "https://business.kakao.com/",
+   "desc": "카카오톡 채널과 카카오맵 매장을 관리합니다",
+   "tags": [
+    "지도",
+    "가게",
+    "카카오톡"
+   ]
+  },
+  {
+   "id": "t-daangn",
+   "cat": "promo",
+   "sub": "지도·매장 등록",
+   "name": "당근비즈니스",
+   "url": "https://business.daangn.com/",
+   "desc": "동네 이웃에게 알리는 가게·모임 홍보",
+   "tags": [
+    "동네",
+    "가게",
+    "광고"
+   ]
+  },
+  {
+   "id": "t-smartstore",
+   "cat": "promo",
+   "sub": "판매·광고",
+   "name": "네이버 스마트스토어",
+   "url": "https://sell.smartstore.naver.com/",
+   "desc": "네이버에 온라인 가게를 엽니다",
+   "tags": [
+    "쇼핑몰",
+    "판매"
+   ]
+  },
+  {
+   "id": "t-naverads",
+   "cat": "promo",
+   "sub": "판매·광고",
+   "name": "네이버애즈",
+   "url": "https://ads.naver.com/",
+   "desc": "네이버 검색·쇼핑 광고 안내와 노하우",
+   "tags": [
+    "광고"
+   ]
+  },
+  {
+   "id": "t-googleads",
+   "cat": "promo",
+   "sub": "판매·광고",
+   "name": "구글 애즈",
+   "url": "https://business.google.com/kr/google-ads/",
+   "desc": "구글 검색과 유튜브에 광고를 냅니다",
+   "tags": [
+    "광고",
+    "유튜브"
+   ]
+  },
+  {
+   "id": "t-reviewnote",
+   "cat": "promo",
+   "sub": "체험단",
+   "name": "리뷰노트",
+   "url": "https://www.reviewnote.co.kr/",
+   "desc": "블로그·인스타그램·유튜브 체험단을 모집하는 곳",
+   "tags": [
+    "체험단",
+    "블로그"
+   ]
+  },
+  {
+   "id": "t-revu",
+   "cat": "promo",
+   "sub": "체험단",
+   "name": "레뷰",
+   "url": "https://www.revu.net/",
+   "desc": "체험단과 인플루언서 홍보를 연결해 주는 곳",
+   "tags": [
+    "체험단",
+    "인플루언서"
+   ]
+  },
+  {
+   "id": "t-blackkiwi",
+   "cat": "promo",
+   "sub": "키워드·검색 추세",
+   "name": "블랙키위",
+   "url": "https://blackkiwi.net/",
+   "desc": "네이버 키워드가 얼마나, 언제 검색되는지 보여 줍니다",
+   "tags": [
+    "키워드",
+    "블로그"
+   ]
+  },
+  {
+   "id": "t-datalab",
+   "cat": "promo",
+   "sub": "키워드·검색 추세",
+   "name": "네이버 데이터랩",
+   "url": "https://datalab.naver.com/",
+   "desc": "네이버 검색어와 쇼핑 분야의 추세",
+   "tags": [
+    "키워드",
+    "트렌드"
+   ]
+  },
+  {
+   "id": "t-trends",
+   "cat": "promo",
+   "sub": "키워드·검색 추세",
+   "name": "구글 트렌드",
+   "url": "https://trends.google.co.kr/trends/",
+   "desc": "검색어의 관심도를 기간·지역별로 비교합니다",
+   "tags": [
+    "키워드",
+    "트렌드"
+   ]
+  },
+  {
+   "id": "t-whereispost",
+   "cat": "promo",
+   "sub": "키워드·검색 추세",
+   "name": "웨어이즈포스트",
+   "url": "https://whereispost.com/",
+   "desc": "내 블로그 글이 네이버 검색에 나오는지 확인합니다",
+   "tags": [
+    "블로그",
+    "키워드"
+   ]
+  },
+  {
+   "id": "t-bizschool",
+   "cat": "promo",
+   "sub": "무료로 배우는 곳",
+   "name": "네이버 비즈니스 스쿨",
+   "url": "https://bizschool.naver.com/",
+   "desc": "스마트플레이스·스마트스토어·광고를 가르치는 네이버 공식 강의",
+   "tags": [
+    "교육",
+    "강의"
+   ]
+  },
+  {
+   "id": "t-daangnschool",
+   "cat": "promo",
+   "sub": "무료로 배우는 곳",
+   "name": "당근비즈니스 자료실",
+   "url": "https://bizschool.daangn.com/",
+   "desc": "당근 공식 시작 안내와 광고 가이드",
+   "tags": [
+    "교육",
+    "강의"
+   ]
+  },
+  {
+   "id": "t-sbiz",
+   "cat": "promo",
+   "sub": "무료로 배우는 곳",
+   "name": "소상공인 지식배움터",
+   "url": "https://edu.sbiz.or.kr/edu/main/main.do",
+   "desc": "소상공인시장진흥공단의 무료 온라인 강의",
+   "tags": [
+    "교육",
+    "강의"
+   ]
+  },
+  {
+   "id": "t-seoulsbdc",
+   "cat": "promo",
+   "sub": "무료로 배우는 곳",
+   "name": "서울시 소상공인아카데미",
+   "url": "https://edu.seoulsbdc.or.kr/main/index.jsp",
+   "desc": "서울시의 소상공인 온라인 강의",
+   "tags": [
+    "교육",
+    "강의"
+   ]
+  },
+  {
+   "id": "t-gmr",
+   "cat": "promo",
+   "sub": "무료로 배우는 곳",
+   "name": "경기도 자영업아카데미",
+   "url": "https://edu.gmr.or.kr/",
+   "desc": "경기도의 소상공인 교육",
+   "tags": [
+    "교육",
+    "강의"
    ]
   }
  ]
